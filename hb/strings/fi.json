@@ -78,5 +78,16 @@
   "77": "Lataaminen vaatii yhteyden",
   "78": "Poista lataus",
   "79": "Paina uudelleen takaisin poistuaksesi",
-  "80": "Kieli vaihdettiin kieleen %s."
+  "80": "Kieli vaihdettiin kieleen %s.",
+  "81": "Ladataan kieltä…",
+  "82": "Kielen lataaminen epäonnistui. Yritä uudelleen.",
+  "83": "Kieli tunnistettu: %s",
+  "84": "Ladataanko kielipaketti, jotta sovellusta voi käyttää kielellä %s?",
+  "85": "Ei nyt",
+  "86": "Lataa kieli",
+  "87": "Virhe tietojen latauksessa",
+  "88": "Virhe äänen toistossa",
+  "89": "Virhe äänen latauksessa",
+  "90": "Kohdetta ei löytynyt",
+  "91": "Sisältöä ei löytynyt tunnuksella: %s"
 }

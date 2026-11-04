@@ -78,5 +78,16 @@
   "77": "Nepieciešams savienojums, lai lejupielādētu",
   "78": "Dzēst lejupielādi",
   "79": "Nospiediet vēlreiz atpakaļ, lai izietu",
-  "80": "Valoda nomainīta uz %s."
+  "80": "Valoda nomainīta uz %s.",
+  "81": "Lejupielādē valodu…",
+  "82": "Valodu nevarēja lejupielādēt. Lūdzu, mēģiniet vēlreiz.",
+  "83": "Noteiktā valoda: %s",
+  "84": "Lejupielādēt valodas pakotni, lai lietotu lietotni %s?",
+  "85": "Ne tagad",
+  "86": "Lejupielādēt valodu",
+  "87": "Kļūda ielādējot datus",
+  "88": "Kļūda atskaņojot audio",
+  "89": "Kļūda lejupielādējot audio",
+  "90": "Ieraksts nav atrasts",
+  "91": "Nav atrasts saturs ar ID: %s"
 }

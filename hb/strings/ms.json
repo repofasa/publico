@@ -78,5 +78,16 @@
   "77": "Anda memerlukan sambungan untuk memuat turun",
   "78": "Padam muat turun",
   "79": "Tekan kembali sekali lagi untuk keluar",
-  "80": "Bahasa ditukar kepada %s."
+  "80": "Bahasa ditukar kepada %s.",
+  "81": "Memuat turun bahasa…",
+  "82": "Tidak dapat memuat turun bahasa. Sila cuba lagi.",
+  "83": "Bahasa dikesan: %s",
+  "84": "Muat turun pakej bahasa untuk menggunakan aplikasi dalam %s?",
+  "85": "Bukan sekarang",
+  "86": "Muat turun bahasa",
+  "87": "Ralat semasa memuatkan data",
+  "88": "Ralat semasa memutar audio",
+  "89": "Ralat semasa memuat turun audio",
+  "90": "Item tidak ditemui",
+  "91": "Tiada kandungan ditemui dengan ID: %s"
 }

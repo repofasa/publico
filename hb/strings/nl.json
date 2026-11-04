@@ -78,5 +78,16 @@
   "77": "Verbinding nodig om te downloaden",
   "78": "Download verwijderen",
   "79": "Druk nogmaals terug om te sluiten",
-  "80": "Taal gewijzigd naar %s."
+  "80": "Taal gewijzigd naar %s.",
+  "81": "Taal wordt gedownload…",
+  "82": "Kan de taal niet downloaden. Probeer het opnieuw.",
+  "83": "Taal gedetecteerd: %s",
+  "84": "Taalpakket downloaden om de app in %s te gebruiken?",
+  "85": "Niet nu",
+  "86": "Taal downloaden",
+  "87": "Fout bij laden van gegevens",
+  "88": "Fout bij afspelen van audio",
+  "89": "Fout bij downloaden van audio",
+  "90": "Item niet gevonden",
+  "91": "Geen inhoud gevonden met ID: %s"
 }

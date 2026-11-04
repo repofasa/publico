@@ -78,5 +78,16 @@
   "77": "Necessites connexió per descarregar",
   "78": "Elimina la descàrrega",
   "79": "Torna a prémer enrere per sortir",
-  "80": "Idioma canviat a %s."
+  "80": "Idioma canviat a %s.",
+  "81": "S'està baixant la llengua…",
+  "82": "No s'ha pogut baixar la llengua. Torna-ho a provar.",
+  "83": "Llengua detectada: %s",
+  "84": "Vols baixar el paquet d'idioma per fer servir l'aplicació en %s?",
+  "85": "Ara no",
+  "86": "Baixa la llengua",
+  "87": "Error en carregar les dades",
+  "88": "Error en reproduir l'àudio",
+  "89": "Error en baixar l'àudio",
+  "90": "Element no trobat",
+  "91": "No s'ha trobat cap contingut amb l'ID: %s"
 }

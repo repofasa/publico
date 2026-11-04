@@ -78,5 +78,16 @@
   "77": "Allalaadimiseks vaja ühendust",
   "78": "Kustuta allalaadimine",
   "79": "Väljumiseks vajuta uuesti tagasi",
-  "80": "Keel muudeti keeleks %s."
+  "80": "Keel muudeti keeleks %s.",
+  "81": "Keele allalaadimine…",
+  "82": "Keelt ei õnnestunud alla laadida. Proovi uuesti.",
+  "83": "Tuvastatud keel: %s",
+  "84": "Kas alla laadida keelepakett, et rakendust keeles %s kasutada?",
+  "85": "Mitte praegu",
+  "86": "Laadi keel alla",
+  "87": "Viga andmete laadimisel",
+  "88": "Viga heli esitamisel",
+  "89": "Viga heli allalaadimisel",
+  "90": "Üksust ei leitud",
+  "91": "Sellist sisu ei leitud ID-ga: %s"
 }

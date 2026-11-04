@@ -78,5 +78,16 @@
   "77": "Kailangan ng koneksyon",
   "78": "Burahin",
   "79": "Pindutin ulit",
-  "80": "Napalipat ang wika sa %s."
+  "80": "Napalipat ang wika sa %s.",
+  "81": "Dina-download ang wika…",
+  "82": "Hindi ma-download ang wika. Pakisubukang muli.",
+  "83": "Natukoy na wika: %s",
+  "84": "I-download ang pakete ng wika para magamit ang app sa %s?",
+  "85": "Hindi ngayon",
+  "86": "I-download ang wika",
+  "87": "Error sa pag-load ng datos",
+  "88": "Error sa pag-play ng audio",
+  "89": "Error sa pag-download ng audio",
+  "90": "Hindi nahanap ang item",
+  "91": "Walang nahanap na nilalaman na may ID: %s"
 }

@@ -78,5 +78,16 @@
   "77": "Keni nevojë lidhje për shkarkim",
   "78": "Hiq shkarkimin",
   "79": "Shtypni mbrapa përsëri për të dalë",
-  "80": "Gjuha u ndryshua në %s."
+  "80": "Gjuha u ndryshua në %s.",
+  "81": "Po shkarkohet gjuha…",
+  "82": "Gjuha nuk u shkarkua dot. Ju lutem, provoni përsëri.",
+  "83": "Gjuha e zbuluar: %s",
+  "84": "Të shkarkohet paketa e gjuhës që të përdoret aplikacioni në %s?",
+  "85": "Jo tani",
+  "86": "Shkarko gjuhën",
+  "87": "Gabim gjatë ngarkimit të të dhënave",
+  "88": "Gabim gjatë riprodhimit të audios",
+  "89": "Gabim gjatë shkarkimit të audios",
+  "90": "Artikulli nuk u gjet",
+  "91": "Nuk u gjet përmbajtje me ID: %s"
 }

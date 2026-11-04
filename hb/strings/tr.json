@@ -78,5 +78,16 @@
   "77": "İndirmek için bağlantı gerekiyor",
   "78": "İndirmeyi sil",
   "79": "Çıkmak için geri tuşuna tekrar basın",
-  "80": "Dil %s olarak değiştirildi."
+  "80": "Dil %s olarak değiştirildi.",
+  "81": "Dil indiriliyor…",
+  "82": "Dil indirilemedi. Lütfen tekrar deneyin.",
+  "83": "Algılanan dil: %s",
+  "84": "Uygulamayı %s dilinde kullanmak için dil paketi indirilsin mi?",
+  "85": "Şimdi değil",
+  "86": "Dili indir",
+  "87": "Veri yüklenirken hata oluştu",
+  "88": "Ses oynatılırken hata oluştu",
+  "89": "Ses indirilirken hata oluştu",
+  "90": "Öğe bulunamadı",
+  "91": "ID: %s için içerik bulunamadı"
 }

@@ -78,5 +78,16 @@
   "77": "Vous avez besoin d'une connexion pour télécharger",
   "78": "Supprimer le téléchargement",
   "79": "Appuyez encore sur retour pour quitter",
-  "80": "Langue changée en %s."
+  "80": "Langue changée en %s.",
+  "81": "Téléchargement de la langue…",
+  "82": "Impossible de télécharger la langue. Veuillez réessayer.",
+  "83": "Langue détectée : %s",
+  "84": "Télécharger le pack de langue pour utiliser l’appli en %s ?",
+  "85": "Pas maintenant",
+  "86": "Télécharger la langue",
+  "87": "Erreur lors du chargement des données",
+  "88": "Erreur lors de la lecture audio",
+  "89": "Erreur lors du téléchargement audio",
+  "90": "Élément introuvable",
+  "91": "Aucun contenu trouvé avec l'ID : %s"
 }

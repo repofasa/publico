@@ -78,5 +78,16 @@
   "77": "Du behöver en anslutning för att ladda ner",
   "78": "Ta bort nedladdning",
   "79": "Tryck tillbaka igen för att avsluta",
-  "80": "Jezik je spremenjen v %s."
+  "80": "Jezik je spremenjen v %s.",
+  "81": "Jezik se prenaša…",
+  "82": "Jezika ni bilo mogoče prenesti. Poskusite znova.",
+  "83": "Zaznan jezik: %s",
+  "84": "Prenesete jezikovni paket za uporabo aplikacije v %s?",
+  "85": "Ne zdaj",
+  "86": "Prenesi jezik",
+  "87": "Napaka pri nalaganju podatkov",
+  "88": "Napaka pri predvajanju zvoka",
+  "89": "Napaka pri prenosu zvoka",
+  "90": "Element ni najden",
+  "91": "Vsebina z ID: %s ni bila najdena"
 }

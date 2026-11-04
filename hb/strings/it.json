@@ -78,5 +78,16 @@
   "77": "Serve una connessione per scaricare",
   "78": "Elimina download",
   "79": "Premi di nuovo indietro per uscire",
-  "80": "Lingua cambiata in %s."
+  "80": "Lingua cambiata in %s.",
+  "81": "Download della lingua…",
+  "82": "Impossibile scaricare la lingua. Riprova.",
+  "83": "Lingua rilevata: %s",
+  "84": "Scaricare il pacchetto lingua per usare l'app in %s?",
+  "85": "Non ora",
+  "86": "Scarica lingua",
+  "87": "Errore nel caricamento dei dati",
+  "88": "Errore nella riproduzione audio",
+  "89": "Errore durante il download dell'audio",
+  "90": "Elemento non trovato",
+  "91": "Nessun contenuto trovato con ID: %s"
 }

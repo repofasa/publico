@@ -78,5 +78,16 @@
   "77": "Zum Herunterladen wird eine Verbindung benötigt",
   "78": "Download löschen",
   "79": "Nochmals zurück drücken zum Beenden",
-  "80": "Sprache auf %s geändert."
+  "80": "Sprache auf %s geändert.",
+  "81": "Sprache wird heruntergeladen…",
+  "82": "Die Sprache konnte nicht heruntergeladen werden. Bitte versuche es erneut.",
+  "83": "Sprache erkannt: %s",
+  "84": "Sprachpaket herunterladen, um die App auf %s zu verwenden?",
+  "85": "Jetzt nicht",
+  "86": "Sprache herunterladen",
+  "87": "Fehler beim Laden der Daten",
+  "88": "Fehler bei der Audiowiedergabe",
+  "89": "Fehler beim Download des Audios",
+  "90": "Eintrag nicht gefunden",
+  "91": "Es wurde kein Inhalt mit ID: %s gefunden"
 }

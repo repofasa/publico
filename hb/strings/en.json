@@ -78,5 +78,16 @@
   "77": "You need a connection to download",
   "78": "Delete download",
   "79": "Press back again to exit",
-  "80": "Language changed to %s."
+  "80": "Language changed to %s.",
+  "81": "Downloading language…",
+  "82": "Could not download the language. Please try again.",
+  "83": "Language detected: %s",
+  "84": "Download the language pack to use the app in %s?",
+  "85": "Not now",
+  "86": "Download language",
+  "87": "Error loading data",
+  "88": "Error playing audio",
+  "89": "Error downloading audio",
+  "90": "Item not found",
+  "91": "No content was found with ID: %s"
 }

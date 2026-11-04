@@ -78,5 +78,16 @@
   "77": "Anda perlu koneksi untuk mengunduh",
   "78": "Hapus unduhan",
   "79": "Tekan kembali lagi untuk keluar",
-  "80": "Bahasa diubah ke %s."
+  "80": "Bahasa diubah ke %s.",
+  "81": "Mengunduh bahasa…",
+  "82": "Gagal mengunduh bahasa. Silakan coba lagi.",
+  "83": "Bahasa terdeteksi: %s",
+  "84": "Unduh paket bahasa untuk menggunakan aplikasi dalam %s?",
+  "85": "Nanti saja",
+  "86": "Unduh bahasa",
+  "87": "Kesalahan saat memuat data",
+  "88": "Kesalahan saat memutar audio",
+  "89": "Kesalahan saat mengunduh audio",
+  "90": "Item tidak ditemukan",
+  "91": "Tidak ditemukan konten dengan ID: %s"
 }
