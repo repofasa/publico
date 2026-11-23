@@ -90,9 +90,9 @@
         },
         {
             "titulo": "Dicembre",
-            "subtitulo": "Non Disponibile",
+            "subtitulo": "A Disposizione",
             "contenido": "2026/diciembre2026-ita",
-            "activo": "no",
+            "activo": "si",
             "imagen": "diciembre",
             "id": "12"
         }

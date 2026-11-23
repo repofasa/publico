@@ -90,9 +90,9 @@
         },
         {
             "titulo": "December",
-            "subtitulo": "Not Not Available Yet Yet",
+            "subtitulo": "Available",
             "contenido": "2026/diciembre2026-eng",
-            "activo": "no",
+            "activo": "si",
             "imagen": "diciembre",
             "id": "12"
         }
