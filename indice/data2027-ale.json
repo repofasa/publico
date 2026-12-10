@@ -1,0 +1,100 @@
+{
+    "data": [
+        {
+            "titulo": "Januar",
+            "subtitulo": "Verfügbar",
+            "contenido": "2027/enero2027-ale",
+            "activo": "si",
+            "imagen": "enero",
+            "id": "1"
+        },
+        {
+            "titulo": "Februar",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/febrero2027-ale",
+            "activo": "no",
+            "imagen": "febrero",
+            "id": "2"
+        },
+        {
+            "titulo": "März",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/marzo2027-ale",
+            "activo": "no",
+            "imagen": "marzo",
+            "id": "3"
+        },
+        {
+            "titulo": "April",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/abril2027-ale",
+            "activo": "no",
+            "imagen": "abril",
+            "id": "4"
+        },
+        {
+            "titulo": "Mai",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/mayo2027-ale",
+            "activo": "no",
+            "imagen": "mayo",
+            "id": "5"
+        },
+        {
+            "titulo": "Juni",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/junio2027-ale",
+            "activo": "no",
+            "imagen": "junio",
+            "id": "6"
+        },
+        {
+            "titulo": "Juli",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/julio2027-ale",
+            "activo": "no",
+            "imagen": "julio",
+            "id": "7"
+        },
+        {
+            "titulo": "August",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/agosto2027-ale",
+            "activo": "no",
+            "imagen": "agosto",
+            "id": "8"
+        },
+        {
+            "titulo": "September",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/septiembre2027-ale",
+            "activo": "no",
+            "imagen": "septiembre",
+            "id": "9"
+        },
+        {
+            "titulo": "Oktober",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/octubre2027-ale",
+            "activo": "no",
+            "imagen": "octubre",
+            "id": "10"
+        },
+        {
+            "titulo": "November",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/noviembre2027-ale",
+            "activo": "no",
+            "imagen": "noviembre",
+            "id": "11"
+        },
+        {
+            "titulo": "Dezember",
+            "subtitulo": "Nicht Verfügbar",
+            "contenido": "2027/diciembre2027-ale",
+            "activo": "no",
+            "imagen": "diciembre",
+            "id": "12"
+        }
+    ]
+}
