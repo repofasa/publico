@@ -2,9 +2,9 @@
     "data": [
         {
             "titulo": "Enero de",
-            "subtitulo": "No Disponible",
+            "subtitulo": "Disponible",
             "contenido": "2027/enero2027",
-            "activo": "no",
+            "activo": "si",
             "imagen": "enero",
             "id": "1"
         },
